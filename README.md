@@ -50,6 +50,8 @@ From an infrastructure perspective, the application separates the frontend, NOC 
 
 The application uses a multi-container architecture consisting of an NGINX frontend and two Node.js backend services.
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/atharvakumkar/raksha-bandhu?utm_source=readme&utm_medium=badge)
+
 ### Infrastructure Diagram
 
 ```text
